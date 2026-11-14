@@ -1,0 +1,135 @@
+/* The Google Docs "Spearmint" resume look, rebuilt in CSS.
+   Sizes and colors were measured from the original Google Docs export.
+   Units are points so print and screen match. */
+
+:root {
+  --ink: #353744;     /* body text */
+  --muted: #666666;   /* dates, titles, contact lines */
+  --heading: #00ab44; /* section headings, subtitle */
+  --metric: #53bb84;  /* ==highlighted== numbers, top bar */
+  --link: #1155cc;
+
+  --main-w: 307.6pt;
+  --side-w: 141.1pt;
+  --gap: 10.4pt;
+}
+
+@page { size: 8.5in 11in; margin: 0 0 43.2pt 0; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  font-family: "Figtree", "Proxima Nova", system-ui, sans-serif;
+  font-size: 11pt;
+  line-height: 15.7pt;
+  letter-spacing: -0.012em; /* Figtree runs ~2.8% wider than Proxima Nova */
+  color: var(--ink);
+  background: #fff;
+}
+
+.page { width: 612pt; padding-top: 50.56pt; }
+
+.bar {
+  margin-left: 73.5pt;
+  width: 468pt;
+  height: 5.25pt;
+  background: var(--metric);
+}
+
+/* Header: name and subtitle on the left, contact lines on the right */
+header, .sheet {
+  margin-left: 77.2pt;
+  display: grid;
+  grid-template-columns: var(--main-w) var(--side-w);
+  column-gap: var(--gap);
+}
+header { margin-top: 18.6pt; }
+header h1 {
+  grid-column: 1; grid-row: 1;
+  font-size: 30pt; line-height: 36.5pt; font-weight: 400;
+  margin-top: 14.2pt;
+}
+header p {
+  grid-column: 1; grid-row: 2;
+  font-size: 18pt; line-height: 21.9pt;
+  color: var(--heading);
+  margin-top: -5.4pt;
+}
+header ul {
+  grid-column: 2; grid-row: 1 / span 2;
+  list-style: none;
+  padding-left: 0; margin-top: 0;
+  color: var(--muted);
+  line-height: 13.5pt;
+}
+header ul li { white-space: nowrap; }
+header ul li::before { content: none; }
+
+.sheet { margin-top: 26.5pt; }
+
+/* Section headings: EXPERIENCE, SKILLS, EDUCATION */
+h2 {
+  font-size: 14pt; line-height: 17.1pt; font-weight: 700;
+  text-transform: uppercase;
+  color: var(--heading);
+  margin-bottom: 8pt;
+}
+* + h2 { margin-top: 22pt; }
+h2 + h3, .sidebar h2 + h3 { margin-top: 0; }
+
+/* Entry header: "Company, City - *Title*" */
+h3 { font-size: 12pt; line-height: 14.6pt; font-weight: 700; }
+h3 em, h3 .sep { font-weight: 400; color: var(--muted); }
+h3 .sep { font-style: normal; }
+* + h3 { margin-top: 11.7pt; }
+
+/* The line right under an entry header: dates, degree */
+h3 + p { font-size: 10pt; line-height: 12.2pt; color: var(--muted); margin-top: 3.6pt; }
+p + p { font-size: 10pt; line-height: 12.2pt; color: var(--muted); }
+
+ul { list-style: none; padding-left: 36pt; margin-top: 3.5pt; }
+li { position: relative; }
+li::before {
+  content: "";
+  position: absolute;
+  left: -17.6pt; top: 5.4pt;
+  width: 4.6pt; height: 4.6pt;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+mark { background: none; color: var(--metric); }
+a { color: var(--link); text-decoration: underline; }
+em { font-style: italic; }
+strong { font-weight: 700; }
+
+/* Sidebar: tighter single-spaced lists, stacked entry headers */
+.sidebar h3 + ul { margin-top: 0; }
+.sidebar * + h3 { margin-top: 12.5pt; }
+.sidebar li { line-height: 13.5pt; }
+.sidebar li::before { top: 4.4pt; }
+.sidebar h3 em { display: block; }
+.sidebar h3 .sep { display: none; }
+.sidebar h3 + p { margin-top: 2pt; }
+
+/* On screen, show the sheet as a page */
+@media screen {
+  body { background: #e9eaee; }
+  .page { margin: 24px auto; background: #fff; min-height: 792pt; box-shadow: 0 1px 6px rgba(0,0,0,.18); }
+}
+/* Phones and narrow windows: one fluid column (screen only; print keeps the page) */
+@media screen and (max-width: 840px) {
+  body { background: #fff; }
+  .page { width: auto; min-height: 0; margin: 0; padding: 20px 16px 32px; box-shadow: none; }
+  .bar { margin-left: 0; width: auto; }
+  header, .sheet { margin-left: 0; grid-template-columns: minmax(0, 1fr); }
+  header { margin-top: 12px; }
+  header h1 { margin-top: 0; font-size: 26pt; line-height: 1.2; }
+  header p { margin-top: 0; }
+  header ul { grid-column: 1; grid-row: auto; margin-top: 10px; }
+  header ul li { white-space: normal; overflow-wrap: anywhere; }
+  .sheet { margin-top: 24px; }
+  .sidebar { margin-top: 22pt; }
+  ul { padding-left: 26pt; }
+  li::before { left: -14pt; }
+}
