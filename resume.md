@@ -16,7 +16,7 @@ Mar 2024 – Present
 
 - Founded and built [Rio Leads AI](https://rioleads.ai), a bilingual AI phone receptionist company built for RGV Texas businesses, and scaled it from ==0 to $10k MRR==.
 - Architected the company codebase (primarily Go) that turns each AI-answered call into a lead for business owners in 60 seconds or less ==(2,100 tests, 108k lines of code).==
-- Led a team of ==2 employees (sales and business development)== alongside ==20 specialized AI agents== (engineering, security, legal, sales, etc.) as an AI native engineering org.
+- Led a team of ==20 specialized AI agents== (engineering, security, legal, sales, etc.) as an AI native engineering org.
 
 ### Google Play, Mountain View, CA - *L3 Software engineer*
 
