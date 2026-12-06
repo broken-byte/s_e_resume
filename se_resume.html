@@ -46,7 +46,7 @@ body {
   background: var(--metric);
 }
 
-/* Header: name and subtitle on the left, contact lines on the right */
+/* Header: name, subtitle, then contact lines in one row underneath */
 header, .sheet {
   margin-left: 77.2pt;
   display: grid;
@@ -66,14 +66,16 @@ header p {
   margin-top: -5.4pt;
 }
 header ul {
-  grid-column: 2; grid-row: 1 / span 2;
+  grid-column: 1 / span 2; grid-row: 3;
+  display: flex; flex-wrap: wrap;
   list-style: none;
-  padding-left: 0; margin-top: 0;
+  padding-left: 0; margin-top: 7pt;
   color: var(--muted);
   line-height: 13.5pt;
 }
 header ul li { white-space: nowrap; }
 header ul li::before { content: none; }
+header ul li + li::before { all: unset; content: "·"; margin: 0 6pt; }
 
 .sheet { margin-top: 26.5pt; }
 
@@ -153,8 +155,7 @@ strong { font-weight: 700; }
 <h1>Ricardo Carrillo</h1>
 <p>Senior software engineer</p>
 <ul>
-<li>Texas</li>
-<li><a href="mailto:ricardo@rioleads.ai">ricardo@rioleads.ai</a></li>
+<li><a href="mailto:ricardo.engineering.applications@gmail.com">ricardo.engineering.applications@gmail.com</a></li>
 <li><a href="https://github.com/broken-byte">github.com/broken-byte</a></li>
 </ul>
 </header>
@@ -163,7 +164,7 @@ strong { font-weight: 700; }
 <h3>Rio Leads AI, McAllen, TX<span class="sep"> - </span><em>Founder &amp; Chief engineer</em></h3>
 <p>Mar 2024 – Present</p>
 <ul>
-<li>Founded and built <a href="https://rioleads.ai">Rio Leads AI</a>, a <mark>bilingual AI phone receptionist company built for RGV Texas businesses</mark></li>
+<li>Founded and built <a href="https://rioleads.ai">Rio Leads AI</a>, a <mark>bilingual AI phone receptionist company built for RGV Texas businesses</mark>.</li>
 <li>Architected the company codebase (primarily Go) that turns each AI-answered call into a lead for business owners in 60 seconds or less <mark>(2,100 tests, 108k lines of code).</mark></li>
 <li>Led a team of <mark>20 specialized AI agents</mark> (engineering, security, legal, sales, etc.) as an AI native engineering org.</li>
 </ul>

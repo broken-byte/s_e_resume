@@ -36,7 +36,7 @@ body {
   background: var(--metric);
 }
 
-/* Header: name and subtitle on the left, contact lines on the right */
+/* Header: name, subtitle, then contact lines in one row underneath */
 header, .sheet {
   margin-left: 77.2pt;
   display: grid;
@@ -56,14 +56,16 @@ header p {
   margin-top: -5.4pt;
 }
 header ul {
-  grid-column: 2; grid-row: 1 / span 2;
+  grid-column: 1 / span 2; grid-row: 3;
+  display: flex; flex-wrap: wrap;
   list-style: none;
-  padding-left: 0; margin-top: 0;
+  padding-left: 0; margin-top: 7pt;
   color: var(--muted);
   line-height: 13.5pt;
 }
 header ul li { white-space: nowrap; }
 header ul li::before { content: none; }
+header ul li + li::before { all: unset; content: "·"; margin: 0 6pt; }
 
 .sheet { margin-top: 26.5pt; }
 
