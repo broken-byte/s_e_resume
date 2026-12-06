@@ -5,7 +5,7 @@
 Senior software engineer
 
 - Texas
-- [basebear@protonmail.com](mailto:basebear@protonmail.com)
+- [ricardo@rioleads.ai](mailto:ricardo@rioleads.ai)
 - [github.com/broken-byte](https://github.com/broken-byte)
 
 ## Experience
@@ -14,7 +14,7 @@ Senior software engineer
 
 Mar 2024 – Present
 
-- Founded and built [Rio Leads AI](https://rioleads.ai), a bilingual AI phone receptionist company built for RGV Texas businesses, and scaled it from ==0 to $10k MRR==.
+- Founded and built [Rio Leads AI](https://rioleads.ai), a ==bilingual AI phone receptionist company built for RGV Texas businesses==
 - Architected the company codebase (primarily Go) that turns each AI-answered call into a lead for business owners in 60 seconds or less ==(2,100 tests, 108k lines of code).==
 - Led a team of ==20 specialized AI agents== (engineering, security, legal, sales, etc.) as an AI native engineering org.
 
@@ -41,8 +41,8 @@ Feb 2020 – Aug 2021
 ### Frameworks/Platforms
 
 - Claude Code [✦✦✦]
-- Astro [✦✦✦]
 - Android [✦✦✦]
+- Swift UI [✦✦]
 
 ### Web development
 
@@ -59,7 +59,7 @@ Feb 2020 – Aug 2021
 ### Tooling
 
 - Linux
-- Git/Github
+- Git
 
 ### Languages
 
